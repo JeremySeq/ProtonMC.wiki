@@ -1,3 +1,4 @@
+# `servers.json`
 - `servers_folder` - the main server folder in which other servers are created
 - `backups_folder` - the main backup folder in which backup folders for specific servers are created
 - `servers_list` - list of servers and their info
